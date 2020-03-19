@@ -1,0 +1,1 @@
+How a farm will run a full node and participate in the blockchain.
